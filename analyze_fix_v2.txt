@@ -1,0 +1,7 @@
+Analyzing app...
+
+  error • The method 'PickerDialogStyle' isn't defined for the type '_RegistrationScreenState' • lib/registration_screen.dart:145:46 • undefined_method
+warning • Unused import: 'package:flutter/material.dart' • test/app_test.dart:1:8 • unused_import
+warning • Unused import: 'package:ceroox/registration_screen.dart' • test/app_test.dart:4:8 • unused_import
+
+3 issues found. (ran in 1.8s)
